@@ -32,5 +32,6 @@ gallery:
   - image: elizabethgrounds-heroshots-6.jpg
   - image: elizabethgrounds-heroshots-7.jpg
   - image: elizabethgrounds-heroshots-8.jpg
+  - image: elizabethgrounds-heroshots-1.jpg
 ---
 My whole life I have been surrounded by creative people and been inspired by the intersection between art, creativity, and intelligent problem-solving. I’m drawn to the patternmaking industry, where user and lifestyle drive your design direction. As a designer, I strive to create practical, timeless designs that function to solve consumer problems and enhance their lives.
